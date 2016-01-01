@@ -12,3 +12,17 @@ Kill interfering processes:
 
 Put interface in monitor mode:
 `airmon-ng start wlan0`
+
+List stations and connected clients:
+`airodump-ng wlan0mon`
+
+Put the interface on a specific channel:
+`airodump-ng wlan0mon`
+
+Deauthenticate client from station:
+`aireplay-ng -0 1 -a 11:22:33:44:55:66 -c 11:22:33:44:55:66 wlan0mon`
+
+* -0 ... deauthenticate
+* 1  ... number of deauthentications
+* -a ... station
+* -c ... client
