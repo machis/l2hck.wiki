@@ -6,3 +6,5 @@ A Wi-Fi deauthentication attack is a type of denial-of-service attack that targe
 The IEEE 802.11 (Wi-Fi) protocol contains the provision for a deauthentication frame.
 
 [Deauthentication attack with aircrack-ng](http://www.aircrack-ng.org/doku.php?id=deauthentication)
+
+`airmon-ng check kill`
