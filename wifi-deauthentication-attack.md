@@ -7,4 +7,8 @@ The IEEE 802.11 (Wi-Fi) protocol contains the provision for a deauthentication f
 
 [Deauthentication attack with aircrack-ng](http://www.aircrack-ng.org/doku.php?id=deauthentication)
 
+Kill interfering processes:
 `airmon-ng check kill`
+
+Put interface in monitor mode:
+`airmon-ng start wlan0`
