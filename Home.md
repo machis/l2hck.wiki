@@ -1,1 +1,2 @@
-Welcome to the l2hck wiki!
+#L2HCK
+
