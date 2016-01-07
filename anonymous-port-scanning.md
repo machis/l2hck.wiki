@@ -8,4 +8,6 @@
 
 **Start Tor Service:**
 
-`service tor start`
+```
+service tor start
+```
