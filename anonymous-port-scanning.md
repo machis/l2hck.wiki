@@ -19,3 +19,5 @@ Active Internet connections (only servers)
 Proto Recv-Q Send-Q Local Address           Foreign Address         State       PID/Program name
 tcp        0      0 127.0.0.1:9050          0.0.0.0:*               LISTEN      4827/tor
 ```
+
+Tor maintains encrypted links to the tor network and through the tor network. The data is sent unencrypted from the tor exit node unless the application itself uses encryption.
