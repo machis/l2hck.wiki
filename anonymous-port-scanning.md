@@ -21,3 +21,14 @@ tcp        0      0 127.0.0.1:9050          0.0.0.0:*               LISTEN      
 ```
 
 Tor maintains encrypted links to the tor network and through the tor network. The data is sent unencrypted from the tor exit node unless the application itself uses encryption.
+
+**proxychains:**
+
+Default configuration is already set to use tor:
+```
+locate proxychains.conf
+/etc/proxychains.conf
+cat /etc/proxychains.conf
+# defaults set to "tor"
+socks4 	127.0.0.1 9050
+```
