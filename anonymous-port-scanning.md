@@ -32,3 +32,16 @@ cat /etc/proxychains.conf
 # defaults set to "tor"
 socks4 	127.0.0.1 9050
 ```
+
+**Scanning through tor network**
+
+With this configuration we could already run an anonymous port scan through tor. Sometimes tor exit nodes are blocked. To deal with this situation we could add an additional proxy after tor to proxychains.
+
+**Important:**
+* `-sT` (TCP connect scan) to go through the proxies.
+* `-PN` no host discovery
+* `-n`  never perform DNS resolution (to prevent DNS leaks)
+
+proxychains nmap -sT -PN -n -p 23 -iR 100
+
+`-iR` random hosts
