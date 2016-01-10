@@ -18,4 +18,7 @@ Define port range:
 
 `-z` ... scan for open port
 
-`netcat -z -v host 80`
+```
+netcat -z -v 216.58.198.206 80
+Connection to 216.58.198.206 80 port [tcp/http] succeeded!
+```
