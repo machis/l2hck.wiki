@@ -33,3 +33,14 @@ client:
 ```
 netcat locahlost 12345
 ```
+
+## Send files through netcat
+
+server:
+```
+netcat -l 12345 > text.txt
+```
+client:
+```
+netcat hck 12345 < text.txt
+```
