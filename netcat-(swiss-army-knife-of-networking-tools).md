@@ -22,3 +22,14 @@ Define port range:
 netcat -z -v 216.58.198.206 80
 Connection to 216.58.198.206 80 port [tcp/http] succeeded!
 ```
+
+## Communicate through netcat
+
+server:
+```
+netcat -l 12345
+```
+client:
+```
+netcat locahlost 12345
+```
