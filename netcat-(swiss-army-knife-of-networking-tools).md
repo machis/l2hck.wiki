@@ -36,6 +36,8 @@ netcat locahlost 12345
 
 ## Send data through netcat
 
+### Send file
+
 server:
 ```
 netcat -l 12345 > text.txt
@@ -44,6 +46,8 @@ client:
 ```
 netcat hck 12345 < text.txt
 ```
+
+### Send directory
 
 server:
 ```
@@ -56,3 +60,5 @@ client:
 tar -czf - dir | netcat host 12345
 ```
 This time the dash (-) means that tar should write the output to standard output which is piped to netcat.
+
+We could also use dd to image a whole disk through netcat.
