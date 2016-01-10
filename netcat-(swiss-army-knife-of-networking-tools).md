@@ -62,4 +62,3 @@ tar -czf - dir | netcat host 12345
 This time the dash (-) means that tar should write the output to standard output which is piped to netcat.
 
 We could also use dd to image a whole disk through netcat.
-
