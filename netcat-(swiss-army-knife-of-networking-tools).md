@@ -34,7 +34,7 @@ client:
 netcat locahlost 12345
 ```
 
-## Send files through netcat
+## Send data through netcat
 
 server:
 ```
@@ -44,3 +44,15 @@ client:
 ```
 netcat hck 12345 < text.txt
 ```
+
+server:
+```
+netcat -l 12345 | tar xzvf -
+```
+The ending dash (-) means that tar will operate on standard input.
+
+client:
+```
+tar -czf - dir | netcat host 12345
+```
+This time the dash (-) means that tar should write the output to standard output which is piped to netcat.
