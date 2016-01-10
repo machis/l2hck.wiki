@@ -18,4 +18,4 @@ Define port range:
 
 `-z` ... scan for open port
 
-`netcat -z -v host 1-1000`
+`netcat -z -v host 80`
