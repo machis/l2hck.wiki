@@ -1,0 +1,1 @@
+[http://www.pearsonitcertification.com/articles/article.aspx?p=472323&seqNum=5](http://www.pearsonitcertification.com/articles/article.aspx?p=472323&seqNum=5)
