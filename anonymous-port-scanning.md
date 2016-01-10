@@ -42,6 +42,6 @@ With this configuration we could already run an anonymous port scan through tor.
 * `-PN` no host discovery
 * `-n`  never perform DNS resolution (to prevent DNS leaks)
 
-proxychains nmap --max-hostgroup 10 --max-parallelism 10 -sT -PN -n -p 80 -iR 100
+proxychains nmap --max-hostgroup 10 --max-parallelism 10 -sT -PN -n -p 80 -iR 100 -oA scan-20160110-0730
 
 `-iR` random hosts
