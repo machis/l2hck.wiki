@@ -19,5 +19,15 @@ E..4p]@.@..d........09.WeX....=z...V.(.....
 ..[...[.
 ```
 
+get only the payload
+
+```
+# tcpflow -DC -i lo
+
+0000: 7965 730a  yes.
+
+0000: 6974 2077 6f72 6b73 0a it works.
+```
+
 first step open server socket with netcat
 send raw packets to connect to socket and send some data
